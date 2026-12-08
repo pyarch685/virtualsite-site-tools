@@ -12,7 +12,7 @@ VirtualSite Site Tools is a Revit tool pack for architectural practices. Ask you
 
 Making these models by hand is heavy lifting. The tools do that part, so the architect keeps the design.
 
-> Built by Malama Mumba, PrArch (SACAP): a registered architect with 25+ years in practice and 14 years as a Chief Architect in South African government.
+> Built by Malama Mumba, PrArch (SACAP): a registered professional architect with 25+ years of built-environment experience in government and the private sector, on large construction projects. Trained and experienced in project management using the JBCC and NEC contracts.
 
 ---
 
@@ -68,8 +68,11 @@ Each tool runs in one Revit transaction, works only on the site model, lists wha
 ## Coming in 2027
 
 - Council submission pack (SANS 10400-A drawing graphics, coverage and FAR, checklist)
-- SANS 10400 design population from the model
-- Stage report writing
+- SANS 10400 compliance checks
+- Stage 1–6 report generation
+- Existing-building models from site photographs, site sketches and scanned plans
+
+**Planned:** contract administration tools that help architects and project managers run JBCC and NEC contracts.
 
 ## Get it
 
